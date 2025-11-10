@@ -1,6 +1,3 @@
-#!/usr/bin/env crystal
+require "./lsd"
 
-require "./lsd/*"
-
-# Run the command
-LsCommand.new.run
+Lsd::Command.run(ARGV)
