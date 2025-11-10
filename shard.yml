@@ -1,0 +1,10 @@
+name: lsd
+version: 0.1.0
+
+authors:
+  - Lily Parker okavatti@proton.me
+
+description: |
+  a simple system utility made with peace and love
+
+license: MIT
